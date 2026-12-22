@@ -1,0 +1,325 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.80,top=2cm,bottom=2.2cm]{geometry}
+\usepackage{enumitem}
+\usepackage{needspace}
+\linespread{1.2}
+% --- more breathing room ---
+\setlist[enumerate]{leftmargin=2.4em,itemsep=5pt,parsep=0pt,topsep=4pt}
+\setlist[itemize]{itemsep=4pt,parsep=0pt,topsep=3pt,partopsep=0pt}
+\renewcommand*{\listitemsymbol}{\raisebox{0.1ex}{\small$\bullet$}\hspace{0.5em}}
+\setlength{\parskip}{4pt}
+\let\oldsection\section
+\renewcommand{\section}[1]{\vspace{10pt}\oldsection{#1}\vspace{2pt}}
+\let\oldsubsection\subsection
+\renewcommand{\subsection}[1]{\vspace{6pt}\oldsubsection{#1}\vspace{2pt}}
+\let\oldcvlistitem\cvlistitem
+% breakable list items so long entries can continue on the next page
+\renewcommand{\cvlistitem}[1]{\begin{itemize}[leftmargin=1.2em,topsep=1pt,itemsep=0pt]\item #1\end{itemize}\vspace{2pt}}
+\let\oldcventry\cventry
+% entry heading stays with at least 3 lines of its text; long descriptions may break across pages
+\renewcommand{\cventry}[6]{\needspace{4\baselineskip}\oldcventry{#1}{#2}{#3}{#4}{#5}{}\vspace{-2pt}{\small #6\par}\vspace{8pt}}
+
+\name{Vanlin}{Sathya}
+\title{Curriculum Vitae}
+\address{Director of Research and Solutions Innovation}{Celona Inc., California, USA}{}
+\email{vanlin@celona.io}
+\homepage{www.vanlinsathya.com}
+\extrainfo{ORCID: \href{https://orcid.org/0000-0003-2987-7298}{0000-0003-2987-7298} \quad \href{https://scholar.google.com/citations?user=sLoGMYAAAAAJ}{Google Scholar} \quad \href{https://dblp.org/pid/126/2518.html}{DBLP}}
+
+\raggedbottom
+\newcommand{\VS}{\textbf{V. Sathya}}
+
+\begin{document}
+\makecvtitle
+
+\section{Professional Summary}
+Wireless research leader with more than 15 years of experience across academia and industry in private 5G/LTE, shared spectrum (CBRS and the 3 GHz band), Wi-Fi/cellular coexistence and next-generation Wi-Fi. Currently Director of Research and Solutions Innovation at Celona, leading applied research, field measurement campaigns and solution architecture for enterprise and industrial private networks. Personally involved in more than 80 commercial private wireless deployments for Fortune 500 enterprises across the US (about \$15 million in projects), applying Ph.D. expertise in indoor coverage, interference management and spectrum sharing from RF design through go-live. Previously in Celona's CTO Office (New Technology Initiatives). Former Post-doctoral Scholar at the University of Chicago, where measurement studies of LAA and Wi-Fi coexistence informed discussions at the FCC, IEEE 802.11 and ETSI BRAN. Author of more than 130 papers, patents and technical reports with over 2,000 citations, and an active contributor to NTIA, the National Spectrum Consortium, the OnGo Alliance and IEEE.
+
+\section{Key Highlights}
+\cvlistitem{\textbf{Field deployments:} 80+ commercial private 5G/LTE deployments, many nationwide and multi-site, for Fortune 500 customers in retail, healthcare, higher education, oil and gas, chemicals, energy, distribution, warehousing and data centers, together about \$15 million in projects.}
+\cvlistitem{\textbf{Research impact:} 2,030+ Google Scholar citations, h-index 23, i10-index 49 (as of December 2026).}
+\cvlistitem{\textbf{Publications:} 45+ refereed journal papers and 60+ refereed conference papers in venues including IEEE Transactions on Wireless Communications, IEEE/ACM Transactions on Networking, IEEE Transactions on Vehicular Technology, IEEE Wireless Communications, IEEE INFOCOM, IEEE ICC and IEEE DySPAN.}
+\cvlistitem{\textbf{Intellectual property:} Inventor on five US patent applications in spectrum management, O-RAN and mobility for private networks.}
+\cvlistitem{\textbf{Policy and standards influence:} Spectrum-sharing findings recognised at the FCC and the US Congress; results cited by Cisco in contributions to ETSI BRAN and IEEE 802.11; technical input to NTIA and NSC PATHSS.}
+\cvlistitem{\textbf{Editorial leadership:} Editor-in-Chief, EAI Endorsed Transactions on Mobile Communications and Applications; Editor, Elsevier Physical Communication.}
+\cvlistitem{\textbf{Industry engagement:} Live private 5G demonstrations at Honeywell User Group (USA and Europe), presentations at Mobility Field Days 13 and 14, and an IEEE FNWF 2025 industry panel on private 5G for Industry 4.0/5.0.}
+
+\section{Professional Experience}
+\cventry{Jul 2025 -- Present}{Advisory Board Member}{Veritus}{Osaka, Japan}{}{}
+\cventry{Feb 2024 -- Present}{Director of Research and Solutions Innovation}{Celona Inc.}{Campbell, California, USA}{}{%
+\begin{itemize}[leftmargin=1.2em]
+\item Lead applied research and solution innovation for enterprise and industrial private 5G/LTE, neutral host and Wi-Fi convergence.
+\item Drive field measurement campaigns in refineries, petrochemical plants, warehouses and enterprise campuses, turning results into products, white papers and peer-reviewed publications.
+\item Personally involved in 80+ commercial private 5G/LTE deployments for Fortune 500 customers (about \$15 million in projects, many nationwide and multi-site) across big-box retail, healthcare, universities, oil and gas, chemical plants, energy, distribution centers, warehouses and data centers.
+\item Own deployments end to end, from RF design and CBRS spectrum planning to validating new use cases (neutral host, AGVs, AMRs and robotics) and direct customer engagement through go-live, applying Ph.D. research in indoor coverage and interference management.
+\item Represent Celona in industry and government forums, including NTIA, the National Spectrum Consortium (PATHSS), the OnGo Alliance and IEEE.
+\item Build university research partnerships (University of Chicago, University of Washington, University of Utah, University of Notre Dame and others) and mentor research interns.
+\end{itemize}}
+\cventry{Oct 2021 -- May 2024}{Senior Research Engineer, New Technology Initiatives (CTO Office)}{Celona Inc.}{Cupertino, California, USA}{}{%
+\begin{itemize}[leftmargin=1.2em]
+\item Defined new technologies and system architecture for end-to-end private 5G solutions spanning RAN and 5G core, including neutral host and seamless roaming between private 5G, macro cellular and Wi-Fi.
+\item Built research prototypes and collaborative testbeds with academia, industry and government partners.
+\item Led hardware and software verification of 4G LTE and 5G NR/NR-U access points in CBRS, C-band and 6 GHz, covering functional, scale, throughput, stress and RF performance testing.
+\item Performed RF planning and field analysis using PRISM, QXDM, NSG, Wireshark, Wi-Fi Explorer Pro and spectrum analysers; triaged field RF issues with cross-functional teams.
+\item Protected company IP through patent filings and contributed to standards and industry bodies (3GPP, IEEE, 5G ACIA, OnGo Alliance, NSC).
+\end{itemize}}
+\cventry{Nov 2016 -- Sep 2021}{Post-doctoral Scholar, Computer Science}{The University of Chicago}{Chicago, Illinois, USA}{}{%
+\begin{itemize}[leftmargin=1.2em]
+\item Built a National Instruments based real-time LTE/Wi-Fi coexistence testbed and designed algorithms for fair coexistence in the 5 GHz unlicensed band.
+\item Led city-scale measurement studies of LAA/Wi-Fi coexistence and of 5G mmWave and mid-band deployments in Chicago; the findings received coverage in UChicago News, Fierce Wireless and SciTech Daily.
+\item Advisors: Prof. Monisha Ghosh (University of Chicago) and Prof. Sumit Roy (University of Washington).
+\end{itemize}}
+\cventry{Jan 2020 -- May 2020}{Adjunct Lecturer, Electrical and Computer Engineering}{University of Illinois at Chicago}{Chicago, Illinois, USA}{}{Taught ECE 436, Computer Communication Networks II.}
+\cventry{Aug 2016 -- Oct 2016}{Project Officer, Computer Science \& Engineering}{IIT Hyderabad}{India}{}{}
+
+\section{Education}
+\cventry{2011 -- 2016}{Ph.D., Computer Science and Engineering}{Indian Institute of Technology (IIT) Hyderabad}{India}{}{Thesis: \href{https://core.ac.uk/download/pdf/200793797.pdf}{\emph{On Improving Data Rates of Indoor Users in LTE Cellular Networks}}. Advisor: Dr. Bheemarjuna Reddy Tamma.}
+\cventry{2009 -- 2011}{M.E., Mobile and Pervasive Computing}{Anna University}{Chennai, India}{}{Thesis: \emph{Smart Sensor to Locate Fire-Fighters using WSN}. Silver Medalist.}
+\cventry{2005 -- 2009}{B.E., Computer Science and Engineering}{Anna University}{Chennai, India}{}{Project: \emph{Implementing QoS for Various Internet Services}.}
+
+\section{Research Interests}
+Private and shared-spectrum networks (CBRS, neutral host, 3 GHz); 5G NR-U/LAA and Wi-Fi coexistence in the 5 and 6 GHz bands; Wi-Fi 6/7/8 resource allocation and multi-AP coordination; 5G NR mmWave and mid-band performance; small cells, HetNets, D2D and full duplex; IoT and M2M scheduling; AI/ML and agentic AI for wireless network management. The overall goal is energy-efficient, low-latency and scalable wireless architectures that meet growing demand for capacity, reliability and connectivity.
+
+\section{Publications}
+\subsection{Refereed Journal Articles \normalfont\small($^*$ corresponding author)}
+\begin{enumerate}
+\item Yalabaka Srikanth, Kalpana Naidu, and \VS, Red Panda Addax Optimizer -- Bidirectional Long Short-Term Memory for cluster head selection and data aggregation in wireless sensor networks, in Elsevier Computers \& Electrical Engineering, September 2026.
+\item Onur Sahin, \VS, and Mehmet Yavuz, GPS-driven estimation of network quality in private network deployments, in Springer Wireless Networks, September 2026.
+\item Onur Sahin, \VS, and Mehmet Yavuz, What will enterprise 6G be?, in Elsevier Computer Networks, 2026.
+\item Joshua Roy Palathinkal, Muhammad Iqbal Rochman, \VS, Mehmet Yavuz, and Monisha Ghosh, Indoor neutral-host networks over shared spectrum and shared infrastructure: a comparison study of real-world deployments, in npj Wireless Technology, August 2026.
+\item Kalpana Naidu, Narasimha Rao Banavathu, \VS, Kota Nageswara Rao, and Sunkaraboina Sreenu, Proficient Implementation of Resource Allocation in New Radio Based Vertical Network Slicing, in IEEE Transactions on Vehicular Technology, 2026.
+\item Lyutianyang Zhang, Liu Cao, Zhengchuan Chen, Dongyu Wei, Mingzhe Chen, \VS, and Shiwen Mao, Wi-Fi 8 Coordinated Beamforming: A Cross-Layer Approach Toward Optimized Access Point Cluster Formation, in IEEE Transactions on Wireless Communications, 2026.
+\item \VS, Steve Toteda, Mehmet Yavuz, and Rajeev Shah, Evolution of Industry 5.0 Using AI-Based AMRs in Industrial Private 5G Network, in IEEE Access, 2026.
+\item \VS, Steve Toteda, and Rajeev Shah, In-Depth Study and Analysis of OT and IT Traffic Separation in Refinery and Petrochemical Industries, in IEEE Access, 2026.
+\item \VS, Onur Sahin, and Mehmet Yavuz, Private networks: Evolution, ecosystem, use cases, architecture, spectrum, and deployment challenges, in Computer Communications, August 2025.
+\item R Roselinkiruba, Onur Sahin, \VS{} and A Keerthika, Optimal edge thinning compression and similarity based data hiding for 5G empowered architecture, in Springer Multimedia Tools and Applications, January 2025.
+\item \VS, Lyutianyang Zhang, Onur Sahin, and Mehmet Yavuz, Enterprise Approach: Performance Analysis of Wi-Fi 6 and 5G Private LAN with Micro-Slicing Feature, in IEEE Access, October 2024.
+\item Onur Sahin, and \VS, Network quality prediction in a designated area using GPS data, in Elsevier Journal of Network and Computer Applications (JNCA), August 2024.
+\item Srikant Manas Kala, Malvika Mishra, Amogh Biju, \VS, Tatsuya Amano, Teruo Higashino, Hirozumi Yamaguchi, and Bheemarjuna Reddy Tamma, Architecture, Performance, and Usability of Mobile Cellular Network Monitoring Applications for Data-Driven Analysis, in IEEE Access, June 2024.
+\item Lyutianyang Zhang, Hao Yin, Sumit Roy, Liu Cao, Xiangyu Gao, and \VS, IEEE 802.11be Network Throughput Optimization With Multi-Link Operation and AP Controller, in IEEE Internet of Things Journal, April 2024.
+\item Srikant Manas Kala, Malvika Mishra, \VS, Tatsuya Amano, Monisha Ghosh, Teruo Higashino, Hirozumi Yamaguchi, Cellular Operator Data Meets Counterfactual Machine Learning, in IEEE Access, April 2024.
+\item Kalpana Naidu, \VS, Efficient Power Allocation in HetNets, in Springer Wireless Personal Communications, March 2024.
+\item Lakshmi Priya Rachakonda, Madhuri Siddula, \VS, A comprehensive study on IoT privacy and security challenges with focus on spectrum sharing in Next-Generation networks (5G/6G/beyond), in Elsevier High-Confidence Computing, March 2024.
+\item R Roselinkiruba, C Saranya Jothi, CP Koushik, A Keerthika, \VS, A video data hiding technique based on pixel sequence, weight interpolation and quorum function, in Springer Multimedia Tools and Applications, March 2024.
+\item Mohit Goyal, \VS, Lyutianyang Zhang, Mugahed Izzeldin, and Mehmet Yavuz, Analysing the performance of commercial 5GC in private network deployment, in International Journal of Mobile Network Design and Innovation (IJMNDI), November 2023.
+\item Muhammad Iqbal Rochman, \VS, Damian Fernandez, Norlen Nunez, Monisha Ghosh, Ahmed S. Ibrahim, and William Payne, A comprehensive analysis of the coverage and performance of 4G and 5G deployments, in Computer Networks, November 2023.
+\item Srikant Manas Kala, \VS$^*$, Kunal Dahiya, Teruo Higashino, and Hirozumi Yamaguchi, Mitigating Trade-off in Unlicensed Network Optimization through Machine Learning and Context Awareness, in IEEE Access, January 2023.
+\item \VS$^*$, Srikant Manas Kala, and Kalpana Naidu, Heterogeneous Networks: From small cells to 5G NR-U, in Springer WPC, December 2022.
+\item \VS$^*$, Muhammad Iqbal Rochman, Thomas Valerrian Pasca, and Monisha Ghosh, Impact of Hidden Node Problem in Association and Data Transmission for LAA Wi-Fi Coexistence, in Computer Communication (COMCOM), August 2022.
+\item Srikant Manas Kala, \VS$^*$, Kunal Dahiya, Teruo Higashino, and Hirozumi Yamaguchi, Identification and Analysis of A Unique Cell Selection Phenomenon in Public Unlicensed Cellular Networks through Machine Learning, in IEEE Access, August 2022.
+\item Srikant Manas Kala, Kunal, \VS$^*$, Teruo Higashino, and Hirozumi Yamaguchi, LTE-LAA cell selection through operator data learning and numerosity reduction, in Pervasive and Mobile Computing, March 2022.
+\item A. Ramamurthy, \VS$^*$, Muhammad Iqbal Rochman, and Monisha Ghosh, ML-Based Classification of Device Environment Using Wi-Fi and Cellular Signal Measurements, in IEEE Access, March 2022.
+\item Anand M. Baswade, Mohith Reddy, A. Franklin, B. R. Tamma, and \VS$^*$, Performance Analysis of Spatially Distributed LTE-U/NR-U and Wi-Fi Networks: An Analytical Model for Coexistence Study, in Elsevier Journal of Network and Computer Applications (JNCA), 2021.
+\item Karuna Samuel Finch, Srikant Manas Kala, and \VS, The Review of Mobile Applications and Wireless Technologies in Sustaining K-12 Schools during COVID-19, in EAI Endorsed Transactions on Mobile Communications and Applications, May 2021.
+\item \VS$^*$, Muhammad Iqbal Rochman, and Monisha Ghosh, Measurement-based coexistence studies of LAA Wi-Fi deployments in Chicago, in IEEE Wireless Communication Magazine (WCM), October 2020. [Impact Factor: 11.39]
+\item \VS$^*$, Srikant Manas Kala, Bhupeshraj S, and Bheemarjuna Reddy Tamma, RAPTAP: A Socio-inspired approach to Resource Allocation and Interference Management in Dense Small Cells, in Springer Wireless Networks, August 2020.
+\item \VS$^*$, Shrestha Ghosh, A. Ramamurthy, and Bheemarjuna Reddy Tamma, Small Cell Planning: Resource Management and Interference Mitigation Mechanisms in LTE HetNets, in Springer Wireless Personal Communications, June 2020.
+\item Anil Kumar Rangisetti, and \VS, QoS Aware and Fault Tolerant Handovers in Software Defined LTE Networks, in Springer Wireless Networks, March 2020.
+\item Adam Dziedzic, \VS$^*$, Monisha Ghosh and Sanjay Krishnan, Machine Learning enabled Spectrum Sharing in Dense LTE-U/Wi-Fi Coexistence Scenarios, in IEEE Open Journal of Vehicular Technology, March 2020.
+\item \VS$^*$, Srikant Manas Kala, Muhammad Iqbal Rochman, Monisha Ghosh and Sumit Roy, Standardization Advances For Cellular and Wi-Fi Coexistence in the Unlicensed 5 and 6 GHz Bands, in ACM GetMobile Magazine, March 2020.
+\item \VS$^*$, Morteza Mehrnoush, Monisha Ghosh and Sumit Roy, Wi-Fi/LTE-U Coexistence: Real-time Issues and Solutions, in IEEE Access, January 2020.
+\item A. Ramamurthy, \VS$^*$, Shrestha Ghosh, Antony Franklin, and Bheemarjuna Reddy Tamma, Dynamic Power Control and Scheduling in Full Duplex Cellular Network with D2D, in Springer Wireless Personal Communications (WPC), October 2018.
+\item Srikant Manas Kala, \VS, M Pavan Kumar Reddy, Betty Lala and Bheemarjuna Reddy Tamma, A Socio-inspired CALM Approach to Channel Assignment Performance Prediction and WMN Capacity Estimation, in Elsevier Journal of Network and Computer Applications (JNCA), October 2018.
+\item Morteza Mehrnoush, Sumit Roy, \VS, and, Monisha Ghosh, On the Fairness of Wi-Fi and LTE-LAA Coexistence, in IEEE Transactions on Cognitive Communications and Networking (TCCN), August 2018.
+\item Morteza Mehrnoush, \VS, Sumit Roy, and Monisha Ghosh, Analytical Modeling of Wi-Fi and LTE-LAA Coexistence: Throughput and Impact of Energy Detection Threshold, in IEEE/ACM Transactions on Networking (ToN), July 2018.
+\item S. Ghosh, \VS$^*$, A. Ramamurthy, B. R. Tamma, A novel resource allocation and power control mechanism for hybrid access femtocells, in Elsevier Computer Communication (COMCOM), May 2017.
+\item Sreekanth, T.V. Pasca, \VS$^*$, and K. Kuchi, Enabling Edge Computing and IoT in Dense Futuristic Networks using cellular, in IEEE Consumer Electronics Magazine, September 2016. [Top 10 most popular articles: 6th position]
+\item \VS$^*$, V. Venkatesh, R. Ramji, A. Ramamurthy, B. R. Tamma, Handover and SINR optimized deployment of LTE femtocells in enterprise environments, in Springer Wireless Personal Communications (WPC), vol. 88, pp. 619-643, June 2016.
+\item \VS$^*$, A. Ramamurthy, S. Kumar, B. R. Tamma, On improving SINR in LTE hetnets with D2D relays, in Elsevier Computer Communications (COMCOM), vol. 83, pp. 27-44, June 2016.
+\item \VS$^*$, A. Ramamurthy, M. Tahalani, B. R. Tamma, On femto placement and decoupled access for downlink and uplink in enterprise environments, in EAI Endorsed Transactions on Future Internet, November 2015.
+\item H. Lokhandwala, \VS$^*$, B. R. Tamma, Phantom Cell Architecture for LTE and its Application in Vehicular IoT Environments, in EAI Endorsed Transactions on Future Internet, July 2015.
+\end{enumerate}
+
+\subsection{Refereed Conference Papers}
+\begin{enumerate}
+\item Lyutianyang Zhang, Yunjian Jia, Liu Cao, \VS, and Maolin Zhang, Toward Interference Mitigation for Wi-Fi 8 Coordinated Beamforming in Multi-AP network, in Proc. of IEEE ICC, May 2026, Glasgow, UK.
+\item Lyutianyang Zhang, Yunjian Jia, Liu Cao, Dongyu Wei, Mingzhe Chen, and \VS, A Model Driven Optimization Toward Next-Generation Multi-AP Coordinated Spatial Reuse, in Proc. of IEEE ICC, May 2026, Glasgow, UK.
+\item \VS, Lyutianyang Zhang, and Mehmet Yavuz, Indoor DAS using CBRS N48 Signals for Private Network Coverage, in Proc. of IEEE ICNC, February 2026, Maui, Hawaii, USA.
+\item \VS, Lyutianyang Zhang, and Mehmet Yavuz, A Test-bed Evaluation of DAS, Wi-Fi, Neutral Host and Outdoor Macro, in Proc. of IEEE ICNC, February 2026, Maui, Hawaii, USA.
+\item Joshua Roy Palathinkal, Muhammad Iqbal Rochman, \VS, Mehmet Yavuz, and Monisha Ghosh, Indoor Sharing in the Mid-Band: A Testbed Evaluation of Neutral-Host, Cellular Macro \& Wi-Fi, in Proc. of IEEE CCNC, January 2026, Las Vegas, USA.
+\item \VS, Lyutianyang Zhang, and Mehmet Yavuz, Indoor Performance Comparison between Outdoor Macro, DAS, Wi-Fi and Neutral Host, in Proc. of IEEE CCNC, January 2026, Las Vegas, USA.
+\item Lyutianyang Zhang, Liu Cao, Dongyu Wei, Mingzhe Chen, Zhengchuan Chen, and \VS, Cross-Layer Channel Sounding Optimization Towards Next-Gen Wi-Fi, in Proc. of IEEE CCNC, January 2026, Las Vegas, USA.
+\item \VS, Steve Toteda, and Rajeev Shah, IT and OT Traffic Separation in Refiners and Petrochemical Industries, in Proc. of IEEE Future Networks World Forum (FNWF), November 2025, Bangalore, India.
+\item Pradyumna Patra, Onur Sahin, \VS, and Ashutosh Dutta, Smart 5G Network Slicing for Collaborative UAV Swarms via Federated Reinforcement Learning, in Proc. of IEEE Future Networks World Forum (FNWF), November 2025, Bangalore, India.
+\item Muhammad Iqbal Rochman, Joshua Roy Palathinkal, \VS, Mehmet Yavuz, and Monisha Ghosh, Neutral-Hosts In The Shared Mid-Bands: Addressing Indoor Cellular Performance, in Proc. of IEEE DYSPAN, 2025, London, UK.
+\item \VS, Mark A Jimenez, Onur Sahin, and Mehmet Yavuz, Private Network - Anywhere and Everywhere, in Proc. of IEEE ICNC, 2025, Honolulu, Hawaii, USA.
+\item \VS, and Mehmet Yavuz, In-Building VOICE Call using Private Network, in Proc. of IEEE ICNC, 2025, Honolulu, Hawaii, USA.
+\item Pradyumna Patra, Onur Sahin, \VS, and Ashutosh Dutta, Private 5G Deployment on Smart Agriculture, in Proc. of IEEE Future Networks World Forum (FNWF), October 2024, Dubai, UAE.
+\item \VS, Onur Sahin, Lyutianyang Zhang, and Mehmet Yavuz, A Measurement Campaign of Commercial Private Network Deployment in Indoor and Outdoor Environments, in Proc. of IEEE VTC, 2024, Washington DC, USA.
+\item \VS, Ed Savage, and Mehmet Yavuz, A Measurement of Commercial Outdoor Private Network Deployment in Refinery Industry, in Proc. of IEEE VTC, 2024, Washington DC, USA.
+\item \VS, Ed Savage, and Mehmet Yavuz, Private Networks for Refinery Industry--Commercial Deployment, in Proc. of IEEE DYSPAN, 2024, Washington DC, USA.
+\item \VS, Aasawaree Deshmukh, Mohit Goyal, and Mehmet Yavuz, Roaming Performance Analysis and Comparison between Wi-Fi and Private Cellular Network, in Proc. of IEEE ICNC, February 2024, Big Island, Hawaii, USA.
+\item \VS, Aasawaree Deshmukh, Manan Shah, and Mehmet Yavuz, Battery Life: Performance Analysis and Comparison between Wi-Fi, CBRS and Macro Deployment System, in Proc. of IEEE ICNC, February 2024, Big Island, Hawaii, USA.
+\item \VS, Manan Shah, and Mehmet Yavuz, Neutral Host Deployment - A Measurement Study on Routing and Mobility Management between Public and Private Network, in Proc. of IEEE Future Network World Forum, November 2023, Washington DC, Baltimore, USA.
+\item Muhammad Iqbal Rochman, \VS, Bill Payne, Mehmet Yavuz, and Monisha Ghosh, A Measurement Study of the Impact of Adjacent Channel Interference between C-band and CBRS, in Proc. of IEEE PIMRC, October 2023, Montreal, Canada.
+\item Kalpana Naidu, and \VS, Impressive Resources distribution in LAA/NR-U with Wi-Fi Concurrent Operation, in Proc. of IEEE IAS Global Conference on Emerging Technologies (GlobConET), May 2023, London, United Kingdom.
+\item \VS, Lyutianyang Zhang, Mohit Goyal, and Mehmet Yavuz, Warehouse Deployment: A Comparative Measurement Study of Commercial Wi-Fi and CBRS Systems, in Proc. of IEEE ICNC, Feb 2023, Hawaii, USA.
+\item \VS, Lyutianyang Zhang, and Mehmet Yavuz, Towards Private 5G O-RAN Implementation: Performance and Business Validation, in Proc. of IEEE Future Networks World Forum, October 2022, Montreal, Canada.
+\item Muhammad Iqbal Rochman, \VS, and Monisha Ghosh, Outdoor-to-Indoor Performance Analysis of a Commercial Deployment of 5G mmWave, in Proc. of IEEE Future Networks World Forum, October 2022, Montreal, Canada.
+\item \VS, Lyutianyang Zhang, and Mehmet Yavuz, A Comparative Measurement Study of Commercial WLAN and 5G LAN System, in Proc. of IEEE VTC, September 2022, London, UK.
+\item Muhammad Iqbal Rochman, Damian Fernandez, Norlen Nunez, \VS, Monisha Ghosh, Ahmed S. Ibrahim, and William Payne, Impact of Device Thermal Performance on 5G mmWave Communication Systems, in Proc. of IEEE International Workshop Technical Committee on Communications Quality and Reliability (CQR), September 2022, Virginia, USA.
+\item Muhammad Iqbal Rochman, Arvind Narayanan, Ahmad Hassan, Bariq Fairmansyah, \VS, Monisha Ghosh, Zhi-Li Zhang, and Feng Qian, A Comparative Measurement Study of Commercial 5G mmWave Deployments, in Proc. of IEEE INFOCOM, May 2022 [Virtual Event].
+\item Muhammad Iqbal Rochman, \VS, Norlen Nunez, Damian Fernandez, Monisha Ghosh, Ahmed S. Ibrahim, and William Payne, A Comparison Study of Cellular Deployments in Chicago and Miami Using Apps on Smartphones, in Proc. of ACM WinTech, February 2022, New Orleans, USA.
+\item Srikant Manas Kala, \VS$^*$, Kunal, Hirozumi Yamaguchi, and Teruo Higashino, Optimizing Unlicensed Coexistence Network Performance Through Data Learning, in Proc. of EAI MobiQuitous, November 2021.
+\item \VS, Muhammad Iqbal Rochman, and Monisha Ghosh, Hidden-Nodes in coexisting LAA \& Wi-Fi: a measurement study of real deployments, in Proc. of IEEE ICC Workshop on Spectrum Sharing Technology for Next Generation Communications, June 2021. [Virtual Event].
+\item Monisha Ghosh, \VS, Muhammad Iqbal Rochman, and William Payne, Broadband Wireless Network Measurements Using Smartphones, in NSF Workshop on Overcoming Measurement Barriers to Internet Research (WOMBIR 2021), January 2021. [Virtual Event].
+\item Srikanth Manas Kala, \VS, Winston K.G. Seah, Eitaro Yamatsuta, Hirozumi Yamaguchi, and Teruo Higashino, Evaluation of Theoretical Interference Estimation Metrics for Dense Wi-Fi Networks, in Proc. of COMSNET, January 2021, Bangalore, India [Virtual Event].
+\item Srikanth Manas Kala, \VS, Eitaro Yamatsuta, Hirozumi Yamaguchi, and Teruo Higashino, Operator Data Driven Cell-Selection in LTE-LAA Coexistence Networks, in Proc. of ACM ICDCN, January 2021, Nara, Japan [Virtual Event].
+\item \VS, A. Ramamurthy, Muhammad Iqbal Rochman, and Monisha Ghosh, QoS guaranteed radio resource scheduling in stand-alone unlicensed MulteFire, in Proc. of IEEE 5G World Forum, September 2020, India [Virtual Event].
+\item Srikanth Manas Kala, \VS, Winston KG Seah, and Bheemarjuna Reddy Tamma, CIRNO: Leveraging Capacity Interference Relationship for Dense Networks Optimization, in Proc. of IEEE Wireless Communications and Networking Conference (WCNC), April 2020, Seoul, South Korea.
+\item \VS, Adam Dziedzic, Monisha Ghosh and Sanjay Krishnan, Machine Learning based detection of multiple Wi-Fi BSSs for LTE-U CSAT, in Proc. of IEEE ICNC Conference track on Machine Learning for Communications and Networking (MLCN), February 2020, Big-Island, Hawaii, USA.
+\item Srikanth Manas Kala, \VS, Suhel Sajjan Magdum, and Bheemarjuna Reddy Tamma, ODiN: Enhancing Resilience of Disaster Networks through Regression Inspired Optimized Routing, in Proc. of IEEE Advanced Network and Telecommunications Systems (ANTS), December 2019, Goa, India.
+\item Gaurav Garg, Venkatarami Reddy, \VS, Antony Franklin A, and Bheemarjuna Reddy Tamma, An SLA-Aware Network Function Selection Algorithm for SFCs, in Proc. of IEEE 5G World Forum, 30 September to 2 October 2019, Dresden, Germany.
+\item \VS, Morteza Mehrnoush, Monisha Ghosh and Sumit Roy, Auto-correlation based sensing of multiple Wi-Fi BSSs for LTE-U CSAT, in Proc. of IEEE Vehicular Technology Conference (VTC) Conference track on Spectrum Sharing, Spectrum Management, and Cognitive Radio, September 2019, Honolulu, Hawaii, USA.
+\item Srikanth Manas Kala, \VS, Suhel Sajjan Magdum, Tulja Vamshi Kiran Buyakar, Hatim Lokhandwala, and Bheemarjuna Reddy Tamma, Designing infrastructure-less disaster networks by leveraging the AllJoyn framework, in Proc. of ICDCN Workshop (EmeRTeS), Jan 2019, Bangalore, India.
+\item \VS, Morteza Mehrnoush, Monisha Ghosh and Sumit Roy, Energy detection based sensing of multiple Wi-Fi BSSs for LTE-U CSAT, in Proc. of IEEE International Conference on Global Communications (GLOBECOM) Symposium on Cognitive Radio and Networks, Dec 2018, Abu Dhabi, UAE.
+\item \VS, Morteza Mehrnoush, Monisha Ghosh and Sumit Roy, Analysis of CSAT performance in Wi-Fi and LTE-U Coexistence, in Proc. of IEEE International Conference on Communications (ICC) Workshop on 5G Ultra Dense Networks, May 2018, Kansas City, MO, USA.
+\item \VS, Morteza Mehrnoush, Monisha Ghosh and Sumit Roy, Association fairness in Wi-Fi and LTE-U coexistence, in Proc. of IEEE Wireless Communications and Networking Conference (WCNC), April 2018, Barcelona, Spain.
+\item Muhammad Iqbal Cholilur Rochman, \VS, and Monisha Ghosh, Impact of changing energy detection thresholds on fair coexistence of Wi-Fi and LTE in the unlicensed spectrum, in Proc. of IEEE Wireless Telecommunication Symposium (WTS), April 2017, Chicago, USA.
+\item Deepa Martolia, \VS, Anil Kumar Rangisetti, Bheemarjuna Reddy Tamma, and Antony Franklin, Enhancing Channel Quality of Victim Macro Users via Joint ABSF and Dynamic Power Control, in Proc. of National Conference on Communication (NCC), March 2017, IIT Madras, Chennai, India.
+\item Anand M. Baswade, \VS, B. R. Tamma, A. Franklin, Unlicensed Carrier Selection and User Offloading in Dense LTE-U Networks, in Proc. of IEEE International Conference on Global Communications (GLOBECOM), 2016.
+\item M. K. Giluka, Sibgath Khan, \VS, and A. Franklin, Leveraging Decoupling in Enabling Energy Aware D2D Communications, in Proc. of IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), November 2016, Bangalore, India.
+\item Akilesh B, \VS, Arun Ramamurthy, and B. R. Tamma, A Novel Scheduling Algorithm to Maximize the D2D Spatial Reuse in LTE Networks, in Proc. of IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), November 2016, Bangalore, India.
+\item Arun Ramamurthy, \VS, Shrestha Ghosh, and B. R. Tamma, On Improving Capacity of Full-Duplex Small Cells with D2D, Published in arXiv, June 2016.
+\item M. K. Giluka, Sibgath, G. M. Krishna, T. Atif, \VS, B. R. Tamma, On Handovers in Uplink/Downlink Decoupled LTE HetNets, in: IEEE Wireless Communications and Networking Conference (WCNC), 2016.
+\item Sreekanth, Thomas, \VS, K. Kuchi, A Novel RACH Mechanism for Dense Cellular-IoT Deployments, in: IEEE Wireless Communications and Networking Conference (WCNC), 2016.
+\item \VS, R. Anilkumar, A. Ramamurthy, B. R. Tamma, Maximizing Dual Cell Connectivity Opportunities in LTE Small Cells Deployment, in: National Conference on Communication (NCC), 2016.
+\item \VS, A. Ramamurthy, B. R. Tamma, Joint placement and power control of LTE femto base stations in enterprise environments, in: IEEE International Conference on Computing, Networking and Communications (ICNC), 2015, pp. 1029--1033.
+\item A. Ramamurthy, \VS, V. Venkatesh, R. Ramji, B. R. Tamma, Energy-efficient Femtocell Placement in LTE Networks, in: IEEE International Conference on Electronics, Computing and Communication Technologies (CONECCT), 2015, pp. 1--6.
+\item \VS, A. Ramamurthy, B. R. Tamma, On placement and dynamic power control of femtocells in LTE hetnets, in: IEEE International Conference on Global Communications (GLOBECOM), 2014, pp. 4394--4399.
+\item M. Tahalani, \VS, A. Ramamurthy, U. Suhas, M. K. Giluka, B. R. Tamma, Optimal placement of femto base stations in enterprise femtocell networks, in: IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), 2014, pp. 1--6.
+\item H. Lokhandwala, \VS, B. R. Tamma, Phantom cell realization in LTE and its performance analysis, in: IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), 2014, pp. 1--6.
+\item Bala Murali Krishna K, S. Madhuri, \VS, B. R. Tamma, A Dynamic Link aggregation Scheme for heterogeneous wireless networks, in: IEEE International Conference on Electronics, Computing and Communication Technologies (CONECCT), 2014, pp. 1--6.
+\item M. K. Giluka, N. Rajoria, A. C. Kulkarni, \VS, B. R. Tamma, Class based dynamic priority scheduling for uplink to support M2M communications in LTE, in: IEEE World Forum on Internet of Things (WF-IoT) Conference, 2014, pp. 313--317. [Referred this work in AT\&T patent]
+\item R. Chaganti, \VS, S. Ahammed, R. Rex, B. R. Tamma, Efficient SON handover scheme for enterprise femtocell networks, in: IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), 2013, pp. 1--6.
+\item \VS, H. V. Gudivada, H. Narayanam, B. M. Krishna, B. R. Tamma, Enhanced distributed resource allocation and interference management in LTE femtocell networks, in: IEEE International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob), 2013, pp. 553--558.
+\item M. Tahalani, \VS, U. Suhas, R. Chaganti, B. R. Tamma, Optimal femto placement in enterprise building, in: IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS), 2013, pp. 1--3.
+\end{enumerate}
+
+\subsection{Short Papers and Posters}
+\begin{enumerate}
+\item Adam Dziedzic, \VS, Monisha Ghosh and Sanjay Krishnan, Detection of multiple Wi-Fi BSSs for LTE-U CSAT using Machine Learning Approach, Presented at Center for Unstoppable Computing (CERES) 2019, University of Chicago, USA.
+\item Srikant Manas Kala, \VS, M Pavan Kumar Reddy and Bheemarjuna Reddy Tamma, iCALM: A Topology Agnostic Socio-inspired Channel Assignment Performance Prediction Metric for Mesh Networks, in Proc. of ACM Mobile Computing and Networking (MobiCom), November 2018, New Delhi, India.
+\item Srikanth Manas Kala, \VS{} and Bheemarjuna Reddy Tamma, Exploring the Relationship between Socio-inspired CALM and Network Capacity through Regression Analysis, in Proc. of IEEE 7th International Conference on Advances in Computing, Communications and Informatics (ICACCI), September 2018, Bangalore, India. [Best Poster Award]
+\item Yuva Kumar, \VS, and Sreenath Ramanath, Enhancing Spectral Efficiency in LTE-D2D Networks, in Proc. of IEEE 9th International Conference on COMmunication System and NETworkS (COMSNETs) poster, January 2017, Bangalore, India.
+\item \VS, B. R. Tamma, Dynamic spectrum allocation in femto based lte network, in: International Conference on Communication Systems and Networks (COMSNETS) poster, 2013, pp. 1--2.
+\item \VS, Bala Murali Krishna K, B. R. Tamma, Efficient Interference Management Scheme for LTE Femtocell Networks, Presented at ACM Mobile Ad Hoc Networking and Computing (Mobihoc), July-August 2013, Bangalore, India.
+\end{enumerate}
+
+\subsection{White Papers}
+\begin{enumerate}
+\item \VS, and Pradhyum Ramkumar, The IT/OT Engineer's Playbook: Deploying Private Wireless Networks for Oil Refineries and Petrochemical Plants, Celona Inc, USA.
+\item \VS, Monisha Ghosh, Michael Calabrese, and Mehmet Yavuz, 3GHz Non-Federal Deployment Low-Power Indoor, NTIA Multi-Stakeholder Forum Band Studies, Jan 2025.
+\item \VS, Mehmet Yavuz, and Monisha Ghosh, Propagation Characterization of Commercially Deployed Networks in Mid- Band Shared Spectrum in Indoor and Outdoor Environments, NSC PATHSS, July 2024.
+\end{enumerate}
+
+\subsection{Book Chapters}
+\cvlistitem{S.K.B. Sangeetha, Dhaya R, K. Veningston, and \VS, Design of a Novel Privacy Preservation based Cyber Security System Framework for Secure Medical Data Transactions in Cloud Storage, in Elsevier Intelligent Edge Computing for Cyber Physical Applications, August 2022.}
+\cvlistitem{Kalpana Naidu, Hemanth Kumar Gai, Amgothu Ravikumar, and \VS, Optimal Resource Allocation Based on Particle Swarm Optimization, in Springer Advances in Communications, Signal Processing, and VLSI, 2019.}
+
+
+\subsection{Datasets}
+\cvlistitem{Srikant Manas Kala, \VS, et al., Unlicensed Cellular Operator Dataset from Public LAA Networks, IEEE DataPort, 2023.}
+
+\section{Patents}
+\cvlistitem{\VS, M. Shah, A. Deshmukh, and Mehmet Yavuz, \emph{Spectrum Reuse Framework in O-RAN Architecture}, US Patent Application 18/448,060, 2025.}
+\cvlistitem{M. Shah, \VS, S. Balasubramanian, and Mehmet Yavuz, \emph{Spectrum Controller to Assist Allocation of Spectrum and Guaranteeing the Quality of Service (QoS) Within the Enterprise Network}, US Patent Application 18/678,965, 2024.}
+\cvlistitem{\VS{} and Srinivasan Balasubramanian, \emph{Method and Apparatus for Determining Channel Quality and Assisting Operation of a CBRS Wireless Communication Network}, US Patent Application 18/347,525, 2024.}
+\cvlistitem{\VS, Shashideep Nuggehalli, and Srinivasan Balasubramanian, \emph{Methods and Apparatus Improving Handoff (HO) Procedures in Varying Indoor Mobility of User Equipment (UE) Operating in Varying Indoor Environments}, US Patent Application 18/302,490, 2023.}
+\cvlistitem{Srinivasan Balasubramanian and \VS, \emph{Methods and Apparatus for Resource Allocation in a Fixed Wireless Network}, US Patent Application 17/883,567, 2023.}
+\cvlistitem{Sreekanth, Thomas, \VS, K. Kuchi, and B. R. Tamma, \emph{A Novel RACH Mechanism for Dense Cellular-IoT Deployments}, Indian provisional patent filed 06.11.2015.}
+
+\section{Honors and Awards}
+\cvlistitem{Spectrum-sharing research findings recognised at the FCC and the US Congress.}
+\cvlistitem{Research results cited by Cisco in contributions to ETSI BRAN (Broadband Radio Access Networks) and the IEEE 802.11 standardization committee, September 2020.}
+\cvlistitem{Invited to present real-time LTE/Wi-Fi coexistence results at the IEEE 802.11 Coexistence Workshop, July 2019.}
+\cvlistitem{Best Poster Award, IEEE ICACCI 2018, for ``Exploring the Relationship between Socio-inspired CALM and Network Capacity through Regression Analysis''.}
+\cvlistitem{Top-10 most popular article (6th) in IEEE Consumer Electronics Magazine for ``A Feasible Cellular Internet of Things''.}
+\cvlistitem{Post-doctoral fellowship funded by the National Science Foundation (NSF), 2016--2021.}
+\cvlistitem{Excellence in Academics Award, first rank in the Department of Computer Science and Engineering, IIT Hyderabad, 2012--2013.}
+\cvlistitem{Excellence in Research Award, IIT Hyderabad, 2013--2014.}
+\cvlistitem{Ph.D. Research Fellowship, Ministry of Human Resource Development (MHRD), Government of India, 2011--2016.}
+\cvlistitem{Full travel grant from IIT Hyderabad to present at IEEE ICNC 2015, Anaheim, USA; travel grants for ACM MobiHoc 2013 and COMSNETS 2013 and 2015.}
+\cvlistitem{Silver Medalist, M.E. in Mobile \& Pervasive Computing, Anna University, 2011.}
+
+\section{Invited Talks, Panels and Demonstrations}
+\cvlistitem{``RF Design for a Converged Wi-Fi 7 and Private 5G Network'', Celona session, \href{https://celona.io/resources/rf-design-for-a-converged-wi-fi-7-and-private-5g-network}{video}, Nov 2026.}
+\cvlistitem{Presenter, ``Industrial OT Demo'': real-time OT sensor monitoring and safety alerts over industrial private 5G, Celona, \href{https://celona.io/resources/industrial-ot-demo}{video}, Aug 2026.}
+\cvlistitem{``Celona AP 20 Demo: One Access Point for Private LTE and Private 5G Networks'' (with P. Shetty), Mobility Field Day 14, \href{https://techfieldday.com/video/celona-ap-20-demo-one-access-point-for-private-lte-and-private-5g-networks/}{video}, May 2026.}
+\cvlistitem{``10 Considerations for Robust Private 5G Wireless Implementation for Yard Management'', Celona webinar, \href{https://celona.io/resources/10-considerations-for-robust-private-5g-wireless-implementation-for-yard-management}{on demand}.}
+\cvlistitem{Panel organizer and moderator, ``Private 5G Wireless for Enabling Industry 4.0/5.0'', IEEE Future Networks World Forum (FNWF), Bangalore, India, Nov 2025.}
+\cvlistitem{Live private 5G demonstrations, Honeywell User Group (HUG) conferences, San Antonio, Texas (Jun 2025) and the Netherlands (Nov 2025).}
+\cvlistitem{``Celona Neutral Host -- Reliable Performance in the Real World'' (with M. Yavuz), Mobility Field Day 13, \href{https://ott.techstrong.tv/mfd13/videos/celona-neutral-host-reliable-performance-in-the-real-world}{video}, May 2025.}
+\cvlistitem{Webinar host, ``Guide to Ending Connectivity Woes at Petrochemical Plants with Private 5G'', Oil \& Gas IQ, Apr 2025.}
+\cvlistitem{Short course on Private 5G Networks, NIST University, India, 2025.}
+\cvlistitem{``Neutral Host: A Measurement Study on Routing and Mobility Management Between Public and Private Networks'', IEEE Industry Connections Open RAN meeting, Nov 2024.}
+\cvlistitem{``3.5 GHz Indoor and Outdoor Deployment'', NTIA Multi-Stakeholder Forum, Washington DC, Oct 2024.}
+\cvlistitem{``Propagation Characterization of Commercially Deployed Networks in Mid-Band Shared Spectrum in Indoor and Outdoor Environments'', NSC PATHSS, Washington DC, Jul 2024.}
+\cvlistitem{IEEE Study Group standards meeting on LTE/NR-U and Wi-Fi coexistence, Jan 2021.}
+\cvlistitem{``Wireless Communication: Past, Present, Future'', Short Term Training Program, GRIET, Hyderabad, India, Nov 2020.}
+\cvlistitem{``5G Wireless Communication and Beyond'', webinar, Rohini College of Engineering \& Technology, India, May 2020.}
+\cvlistitem{``Will Spectrum Sharing Quench the Need of Future Wireless (6G)?'', University of Illinois at Chicago, Jan 2020.}
+\cvlistitem{Live demo, ``Association Fairness in LTE/Wi-Fi Coexistence'', IEEE ICC 2018, Paris (National Instruments booth).}
+\cvlistitem{Live demo, ``LTE/Wi-Fi Coexistence: Impact of Interference on Real-time Video Streaming over Wi-Fi'', IEEE DySPAN 2017, Baltimore.}
+\cvlistitem{Guest lectures: ``Open Challenges in IoT'', Jansons Institute of Technology (Jul 2016); ``Recent Trends in Mobile Communication'', Velammal Engineering College (Dec 2014).}
+
+\section{Media Coverage}
+\cvlistitem{``More cell phone data use is negatively affecting Wi-Fi performance, study finds'', \href{https://physicalsciences.uchicago.edu/news/article/more-cell-phone-data-use-is-negatively-affecting-wi-fi-performance-study-finds/}{UChicago News}, 2021; also covered by Wireless Web and Slashdot.}
+\cvlistitem{``Increased Cell Phone Data Use is Negatively Affecting Wi-Fi Performance'', California News and SciTech Daily, 2021.}
+\cvlistitem{``University of Chicago research finds `severe' degradation in Wi-Fi due to LAA'', Fierce Wireless, 2021.}
+
+\section{Professional Service}
+\subsection{Editorial Roles}
+\cvlistitem{Editor-in-Chief, EAI Endorsed Transactions on Mobile Communications and Applications.}
+\cvlistitem{Editor, Elsevier Physical Communication (PHYCOM).}
+\cvlistitem{Guest Editor, MDPI; Editorial Board Member, Future Internet.}
+\subsection{Technical Program Committees and Session Chair}
+\cvlistitem{TPC Member: IEEE TEMSMET 2026; IEEE ICC 2021, 2022; EuCNC \& 6G Summit 2021, 2022; COMNETSAT 2021, 2022; SPCOM 2020; NCC 2018--2020; COMSNETS Posters 2019.}
+\cvlistitem{Session Chair: IEEE ICNC 2020 Technical Symposium and CNC Workshop.}
+\subsection{Peer Reviewer}
+\cvlistitem{\textbf{Journals:} IEEE Transactions on Wireless Communications, IEEE/ACM Transactions on Networking, IEEE Transactions on Mobile Computing, IEEE Transactions on Communications, IEEE Transactions on Cognitive Communications and Networking, IEEE Transactions on Vehicular Technology, IEEE Transactions on Electromagnetic Compatibility, IEEE Communications Letters, IEEE Wireless Communications Letters, IEEE Networking Letters, IEEE Access, Transactions on Emerging Telecommunications Technologies, Springer Wireless Personal Communications, Elsevier JNCA, Elsevier Computer Networks, Elsevier Computer Communications, Journal of Traffic and Transportation Engineering, Future Internet, EAI Endorsed Transactions.}
+\cvlistitem{\textbf{Conferences:} IEEE ICC 2018, 2022; IEEE VTC 2017, 2019, 2020; IEEE 5G World Forum 2020; UBICOMM 2020; NCC 2018--2020; IEEE ANTS 2014.}
+\subsection{Professional Memberships}
+\cvlistitem{IEEE (Communications Society, Young Professionals); OnGo Alliance (CBRS); National Spectrum Consortium (NSC).}
+
+\section{Teaching and Mentoring}
+\subsection{Teaching}
+\cvlistitem{Adjunct Lecturer, ECE 436 Computer Communication Networks II, University of Illinois at Chicago, Spring 2020.}
+\cvlistitem{Teaching Assistant, IIT Hyderabad: CS 5070 Networked Wireless Systems (2013--2016), CS 3030 Operating Systems (2012--2014), CS 3040 Computer Networks (2012), ID 1061 Introduction to Computer Programming (2012).}
+\subsection{Mentoring Programs}
+\cvlistitem{Mentor, Lumiere Research Scholar Program, 2022--2023.}
+\cvlistitem{Mentor, IIT Hyderabad Alumni Mentorship Program, supporting research career development of current students.}
+\subsection{Research Interns and Students Mentored}
+\textbf{Graduate interns} (then $\rightarrow$ now)
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Mugahed Izzeldin (University of Utah, USA $\rightarrow$ Ph.D. candidate, University of Utah, USA)
+\item Lyutianyang Zhang (University of Washington, USA $\rightarrow$ Researcher, Chongqing University, China)
+\item Shrestha Ghosh (IIEST Shibpur, India $\rightarrow$ Assistant Professor, IIT Kharagpur, India; Ph.D., Max Planck Institute for Informatics and Saarland University, Germany)
+\item Milind Thilani (IIT Kharagpur, India $\rightarrow$ Amazon, USA)
+\item Varsha Venkat (Stony Brook University, USA $\rightarrow$ Intuit, USA)
+\item Rithi Ramji (University of Florida, USA $\rightarrow$ Microsoft, USA)
+\item Keshav Goel (NIT, India $\rightarrow$ Amazon, India)
+\item Riddhi Rex (Anna University, India $\rightarrow$ Stony Brook University, USA)
+\end{itemize}\vspace{4pt}
+\textbf{Undergraduate researchers} (then $\rightarrow$ now)
+\begin{itemize}[leftmargin=1.4em,itemsep=2pt]
+\item Arun Ramamurthy (IIT Bombay, India $\rightarrow$ TCS Innovation Labs, India)
+\item Harsha Vardhan Gudivada (IIT Hyderabad, India $\rightarrow$ Morgan Stanley, India)
+\item Hemanth Narayanam (IIT Hyderabad, India)
+\item Touheed Anwar Atif (IIT Hyderabad, India $\rightarrow$ Ph.D. researcher, University of Michigan, USA)
+\item Akilesh Badrinaaraayanan (IIT Hyderabad, India $\rightarrow$ Ph.D. student, Carnegie Mellon University, USA; previously Mila, Canada)
+\item Sandeep Kumar (IIT Hyderabad, India $\rightarrow$ WiSig Networks, India)
+\end{itemize}\vspace{4pt}
+
+\section{Research Collaborations}
+\cvlistitem{\textbf{Universities:} University of Chicago, University of Washington, University of Utah, University of Notre Dame, North Carolina A\&T State University, Osaka University (Japan), NIT Warangal (India), NIST University (India).}
+\cvlistitem{\textbf{Collaborators:} Prof. Monisha Ghosh (Notre Dame), Prof. Sumit Roy (University of Washington), Prof. Bill Payne (University of Chicago), Prof. Ahmed S. Ibrahim (Florida International University), Prof. Winston Seah (Victoria University of Wellington), Prof. Hirozumi Yamaguchi and Prof. Teruo Higashino (Osaka University), Prof. Sanjay Krishnan (University of Chicago), Prof. Antony Franklin (IIT Hyderabad), Dr. Anil Kumar Rangisetti (IIIT Gwalior), Dr. Mukesh Kumar Giluka (IIIT Nagpur), Dr. Kalpana Naidu (NIT Warangal), Dr. Morteza Mehrnoush, Dr. Thomas Valerrian Pasca (Qualcomm), Dr. Anand Baswade, Dr. Adam Dziedzic, Dr. Srikant Manas Kala (Osaka University), Dr. Muhammad Iqbal Rochman (University of Chicago), Dr. Ajay Pratap, Dr. Nitish Rajoria, Arvind Narayanan (University of Minnesota) and others.}
+
+\section{Conference Presentations and Participation}
+\cvlistitem{\textbf{Papers presented:} IEEE ICNC 2026 (Maui), IEEE FNWF 2025 (Bangalore), IEEE ICNC 2025 (Honolulu), IEEE DySPAN 2024 (Washington DC), IEEE ICNC 2023 (Honolulu), IEEE 5G World Forum 2022 (Montreal), IEEE VTC 2022 (London), IEEE 5G World Forum 2020, IEEE ICNC 2020 (Hawaii), IEEE VTC 2019 (Honolulu), IEEE GLOBECOM 2018 (Abu Dhabi), IEEE WTS 2017 (Chicago), IEEE DySPAN 2017 (Baltimore, demo), IEEE GLOBECOM 2016 (Washington DC), IEEE WCNC 2016 (Doha), NCC 2016 (IIT Guwahati), IEEE ICNC 2015 (Anaheim), IEEE ANTS 2014 (New Delhi), COMSNETS 2012 (Bangalore).}
+\cvlistitem{\textbf{Industry events attended:} Honeywell User Group (USA and Europe) 2025; RoboBusiness, Santa Clara 2025; WLPC, Phoenix 2025 and 2026; POWDER-RENEW Mobile and Wireless Week, University of Utah 2019; OpenAirInterface North America Workshop, Nokia Bell Labs 2019.}
+
+\end{document}
