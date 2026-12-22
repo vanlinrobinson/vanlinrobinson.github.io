@@ -14,6 +14,7 @@ NAV_MORE = [('Awards', 'awards.html'), ('Talks &amp; Media', 'talks.html'), ('Se
 
 def page(fname, title, body, extra_head=''):
     navm = ''.join(f'<li class="masthead__menu-item"><a href="{h}"{" class=\"active\"" if h==fname else ""}>{t}</a></li>' for t, h in NAV_MAIN)
+    navm += ''.join(f'<li class="masthead__menu-item more"><a href="{h}"{" class=\"active\"" if h==fname else ""}>{t}</a></li>' for t, h in NAV_MORE)
     navx = ''.join(f'<li><a href="{h}"{" class=\"active\"" if h==fname else ""}>{t}</a></li>' for t, h in NAV_MAIN + NAV_MORE)
     full = 'Vanlin Sathya, Ph.D.' if fname == 'index.html' else f'{title} - Vanlin Sathya'
     return f'''<!DOCTYPE html>
@@ -79,15 +80,15 @@ a:hover{color:var(--accent)}
 img{max-width:100%}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .masthead{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
-.masthead__inner-wrap{max-width:1100px;margin:0 auto;padding:0 1.5em}
+.masthead__inner-wrap{max-width:1280px;margin:0 auto;padding:0 1.5em}
 .greedy-nav{position:relative;display:flex;align-items:center;min-height:3.6em}
-.site-title{font-weight:700;color:var(--text);text-decoration:none;padding:.5em 0;margin-right:3.2em;border-bottom:3px solid transparent;white-space:nowrap}
-.visible-links{display:flex;list-style:none;margin:0;padding:0;gap:0 2.3em}
+.site-title{font-weight:700;color:var(--text);text-decoration:none;padding:.5em 0;margin-right:2.2em;border-bottom:3px solid transparent;white-space:nowrap}
+.visible-links{display:flex;list-style:none;margin:0;padding:0;gap:0 1.55em;font-size:.94em}
 .visible-links a{color:var(--text);text-decoration:none;padding:.5em 0;display:block;border-bottom:3px solid transparent;white-space:nowrap}
 .site-title.active,.visible-links a.active{font-weight:700;border-color:var(--text)}
 .site-title:hover,.visible-links a:hover{border-color:var(--muted);color:var(--text)}
-.theme-toggle{margin-left:2em;background:none;border:0;color:var(--text);font-size:1.05em;cursor:pointer;min-width:44px;min-height:44px}
-.menu-toggle{margin-left:auto;background:none;border:0;cursor:pointer;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:0 6px}
+.theme-toggle{margin-left:auto;background:none;border:0;color:var(--text);font-size:1.05em;cursor:pointer;min-width:44px;min-height:44px}
+.menu-toggle{margin-left:.5em;background:none;border:0;cursor:pointer;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;gap:5px;padding:0 6px}
 .menu-toggle span{display:block;height:4px;border-radius:2px;background:var(--text)}
 .hidden-links{position:absolute;right:0;top:100%;margin:6px 0 0;padding:.4em 0;list-style:none;background:var(--card);border:1px solid var(--line);border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,.12);min-width:13em}
 .hidden-links a{display:block;padding:.45em 1.1em;color:var(--text);text-decoration:none}
@@ -136,6 +137,8 @@ img{max-width:100%}
 .page__footer a{color:#ddd;text-decoration:none}
 .page__footer a:hover{color:#fff;text-decoration:underline}
 .social-icons{list-style:none;padding:0;margin:0 0 1em;display:flex;flex-wrap:wrap;gap:.3em 1.2em;text-transform:uppercase;font-weight:700}
+@media(min-width:1181px){.menu-toggle,.hidden-links{display:none!important}}
+@media(max-width:1180px){.visible-links .more{display:none}}
 @media(max-width:1024px){.sidebar{font-size:.8em}#main{grid-template-columns:160px minmax(0,1fr)}}
 @media(max-width:820px){
  .visible-links{display:none}
