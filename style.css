@@ -28,10 +28,10 @@ img{max-width:100%}
 .author__name{font-size:1.2em;margin:.6em 0 0;line-height:1.25}
 .author__bio{margin:.6em 0 1.2em}
 .author__urls{list-style:none;margin:0;padding:0}
-.author__urls li{display:flex;align-items:center;gap:.55em;padding:.28em 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.author__urls li{display:flex;align-items:flex-start;gap:.55em;padding:.28em 0;line-height:1.35}
 .author__urls a{text-decoration:none;color:var(--text);display:flex;align-items:center;gap:.55em}
 .author__urls a:hover{text-decoration:underline}
-.author__urls i{width:1.1em;text-align:center;font-size:1.05em}
+.author__urls i{flex:none;width:1.1em;text-align:center;font-size:1.05em;margin-top:.1em}
 .btn--follow{display:none}
 .page{max-width:780px}
 .page__title{font-size:1.6em;margin:0 0 .55em;line-height:1.1}
