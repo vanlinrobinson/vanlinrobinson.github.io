@@ -395,6 +395,7 @@ kb = '''<h2>Videos and Webinars</h2><hr><ul class="items">
 <li><strong><a href="https://web.archive.org/web/20260418134422/https://www.celona.io/refinery-tour">Refinery Tour</a></strong> <i class="fas fa-pen-nib" aria-hidden="true"></i><br>Celona web feature on private 5G in a refinery</li>
 </ul>
 <h2>Invited Talks, Panels and Demonstrations</h2><hr><ul>
+<li>Live demonstration, &ldquo;IT/OT Convergence over Industrial Private 5G: Real-Time OT Sensor Monitoring and Safety Alerts&rdquo;, Celona Frequency event, San Jose, California, April 2026</li>
 <li>Panel organizer and moderator, &ldquo;Private 5G Wireless for Enabling Industry 4.0/5.0&rdquo;, IEEE Future Networks World Forum, Bangalore, India, November 2025</li>
 <li>Live private 5G demonstrations, Honeywell User Group, San Antonio, Texas (June 2025) and the Netherlands (November 2025)</li>
 <li>&ldquo;Celona AP 20 Demo: One Access Point for Private LTE and Private 5G Networks&rdquo; (with P. Shetty), Mobility Field Day 14, May 2026</li>
