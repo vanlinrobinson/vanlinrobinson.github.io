@@ -185,8 +185,23 @@ fb.addEventListener('click',()=>{au.classList.toggle('open');fb.setAttribute('ar
 const yrs=document.querySelector('.pub-years');
 if(yrs)yrs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of yrs.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);for(const d of document.querySelectorAll('.year-publications'))d.hidden=d.id!=='pub-'+b.dataset.y});
 }
+
+// Live Google Scholar numbers, refreshed weekly by a GitHub Action into assets/scholar.json
+fetch('assets/scholar.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;
+const f=n=>Number(n).toLocaleString('en-US');
+for(const el of document.querySelectorAll('[data-stat]')){const v=d[el.dataset.stat];if(v)el.textContent=f(v)}
+const K=Object.entries(d.papers||{});const lcp=(a,b)=>{let i=0;while(i<a.length&&a[i]===b[i])i++;return i};
+for(const el of document.querySelectorAll('.cites[data-t]')){const t=el.dataset.t;let best=0,v=0;for(const [k,n] of K){const l=lcp(t,k);if(l>best||(l===best&&n>v)){best=l;v=n}}
+if(v&&best>=Math.min(25,t.length)){el.textContent='[Cited by '+v+']';el.hidden=false}}
+}).catch(()=>{});
 '''
 open(OUT + '/style.css', 'w').write(CSS)
+import os as _os
+_sj = OUT + '/assets/scholar.json'
+if not _os.path.exists(_sj):
+    json.dump({'updated': None, 'citations': 2030, 'h': 23, 'i10': 49,
+               'papers': {re.sub(r'[^a-z0-9]', '', p['t'].lower())[:60]: p['c'] for p in PUBS if p.get('c')}},
+              open(_sj, 'w'), indent=1)
 open(OUT + '/site.js', 'w').write(JS)
 
 # ---------- helpers
@@ -208,7 +223,8 @@ def cite(p, link=True):
     if p.get('ax'): s += f' <a class="pdf-btn" href="https://arxiv.org/pdf/{p["ax"]}" target="_blank" rel="noopener" title="Free PDF on arXiv"><i class="fas fa-file-pdf"></i> PDF</a>'
     if p.get('pdf'): s += f' <a class="pdf-btn" href="{e(p["pdf"])}" target="_blank" rel="noopener" title="Free full text"><i class="fas fa-file-pdf"></i> {"PDF" if not p.get("ax") else "Publisher PDF"}</a>'
     if link: s += f' <a class="pi" href="{schl(p)}" title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-link"></i></a>'
-    if p.get('c'): s += f' <span class="cites">[Cited by {p["c"]}]</span>'
+    k = re.sub(r'[^a-z0-9]', '', p['t'].lower())[:60]
+    s += f' <span class="cites" data-t="{k}"{"" if p.get("c") else " hidden"}>[Cited by {p.get("c") or 0}]</span>'
     return f'<li>{s}</li>'
 
 # ---------- HOME
@@ -217,7 +233,7 @@ home = '''<p>I am the <em>Director of Research and Solutions Innovation</em> at 
 <p>Before Celona, I was a <em>Post-doctoral Scholar</em> in the Department of Computer Science at the <em>University of Chicago</em> (2016&ndash;2021), funded by the National Science Foundation and advised by Prof. <a class="person" href="https://wireless.nd.edu/people/faculty/4493/" target="_blank" rel="noopener">Monisha Ghosh</a> and Prof. <a class="person" href="https://people.ece.uw.edu/roy" target="_blank" rel="noopener">Sumit Roy</a>. There I built a real-time LTE/Wi-Fi coexistence testbed and led city-scale measurement studies of LAA and 5G in Chicago; these findings informed discussions at the FCC, IEEE 802.11 and ETSI BRAN and were covered by UChicago News, Fierce Wireless and SciTech Daily.</p>
 <p>I received my <em>Ph.D. in Computer Science and Engineering</em> from the <em>Indian Institute of Technology (IIT) Hyderabad</em> in 2016, where my thesis addressed improving data rates of indoor users in LTE cellular networks. Before that, I obtained my <em>M.E. in Mobile and Pervasive Computing</em> (Silver Medalist) and <em>B.E. in Computer Science and Engineering</em> from <em>Anna University, Chennai</em>.</p>
 <p>I work closely with industry and government, representing Celona at NTIA, the National Spectrum Consortium, the OnGo Alliance and IEEE, and I mentor research interns from universities across the US.</p>
-<div class="stat-line"><span><b>2,030+</b> citations</span><span><b>23</b> h-index</span><span><b>49</b> i10-index</span><span><b>130+</b> papers, patents and reports</span></div>
+<div class="stat-line"><span><b data-stat="citations">2,030+</b> citations</span><span><b data-stat="h">23</b> h-index</span><span><b data-stat="i10">49</b> i10-index</span><span><b>130+</b> papers, patents and reports</span></div>
 <h2 id="research-interests">Research Interests</h2>
 <p>My research lies broadly in <em>wireless networking and spectrum sharing</em>, with a focus on making private and public networks work well together indoors and out. Key areas include:</p>
 <ul>
