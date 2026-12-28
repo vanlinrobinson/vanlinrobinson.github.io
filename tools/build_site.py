@@ -50,6 +50,7 @@ def page(fname, title, body, extra_head=''):
 <li><a href="https://scholar.google.com/citations?user=sLoGMYAAAAAJ&amp;hl=en"><i class="ai ai-fw ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></li>
 <li><a href="https://orcid.org/0000-0003-2987-7298"><i class="ai ai-fw ai-orcid" aria-hidden="true" style="color:#a6ce39"></i>ORCID</a></li>
 <li><a href="https://dblp.org/pid/126/2518.html"><i class="ai ai-fw ai-dblp" aria-hidden="true"></i>DBLP</a></li>
+<li><a href="https://www.webofscience.com/wos/author/record/T-2174-2019"><i class="ai ai-fw ai-clarivate" aria-hidden="true"></i>Web of Science</a></li>
 <li><a href="assets/Vanlin_Sathya_CV.pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i>CV</a></li>
 </ul></div>
 </div>
@@ -251,7 +252,7 @@ home = '''<p>I am the <em>Director of Research and Solutions Innovation</em> at 
 <ul class="items">
 <li><strong>Policy and Standards Impact</strong><br>Spectrum-sharing findings recognised at the FCC and the US Congress; results cited by Cisco in contributions to ETSI BRAN and IEEE 802.11; technical input to NTIA and NSC PATHSS.</li>
 <li><strong>Research Contributions</strong><br>Author of <strong>45+ journal papers</strong> and <strong>60+ conference papers</strong> in venues including IEEE/ACM Transactions on Networking, IEEE Transactions on Wireless Communications, IEEE Wireless Communications and IEEE INFOCOM, and inventor on five US patent applications.</li>
-<li><strong>Editorial and Scholarly Service</strong><ul><li>Editor-in-Chief, <em>EAI Endorsed Transactions on Mobile Communications and Applications</em></li><li>Editor, <em>Elsevier Physical Communication</em></li><li>TPC member for IEEE ICC, EuCNC &amp; 6G Summit and others; reviewer for leading IEEE journals</li></ul></li>
+<li><strong>Editorial and Scholarly Service</strong><ul><li>Editor-in-Chief, <em>EAI Endorsed Transactions on Mobile Communications and Applications</em></li><li>Editor, <em>Elsevier Physical Communication</em></li><li>TPC member for IEEE ICC, EuCNC &amp; 6G Summit and others; reviewer for leading IEEE journals (<a href="https://www.webofscience.com/wos/author/record/T-2174-2019">196 verified reviews</a>)</li></ul></li>
 <li><strong>Industry Engagement</strong><br>Live private 5G demonstrations at Honeywell User Group (USA and Europe), Mobility Field Days 13 and 14, and an IEEE FNWF 2025 industry panel on private 5G for Industry 4.0/5.0.</li>
 <li><strong>Fellowships and Awards</strong><ul><li>NSF-funded post-doctoral fellowship, University of Chicago (2016&ndash;2021)</li><li>MHRD Ph.D. Research Fellowship, Government of India (2011&ndash;2016)</li><li>Best Poster Award, IEEE ICACCI 2018</li></ul></li>
 <li><strong>Teaching and Mentorship</strong><br>Adjunct Lecturer at the University of Illinois at Chicago; mentored graduate and undergraduate researchers who went on to Ph.D. programs and to Amazon, Microsoft and Morgan Stanley.</li>
@@ -428,6 +429,7 @@ sb = '''<h2>Editorial Roles</h2><hr><ul>
 <li>TPC Member: IEEE TEMSMET 2026; IEEE ICC 2021, 2022; EuCNC &amp; 6G Summit 2021, 2022; COMNETSAT 2021, 2022; SPCOM 2020; NCC 2018&ndash;2020; COMSNETS Posters 2019</li>
 <li>Session Chair: IEEE ICNC 2020 Technical Symposium and CNC Workshop</li></ul>
 <h2>Peer Review</h2><hr><ul>
+<li><strong>Verified record:</strong> 196 verified peer reviews for 27 journals, recorded on my <a href="https://www.webofscience.com/wos/author/record/T-2174-2019">Web of Science reviewer profile</a> (formerly Publons; ResearcherID T-2174-2019)</li>
 <li><strong>Journals:</strong> IEEE Transactions on Wireless Communications, IEEE/ACM Transactions on Networking, IEEE Transactions on Mobile Computing, IEEE Transactions on Communications, IEEE Transactions on Cognitive Communications and Networking, IEEE Transactions on Vehicular Technology, IEEE Transactions on Electromagnetic Compatibility, IEEE Communications Letters, IEEE Wireless Communications Letters, IEEE Networking Letters, IEEE Access, Transactions on Emerging Telecommunications Technologies, Springer Wireless Personal Communications, Elsevier JNCA, Elsevier Computer Networks, Elsevier Computer Communications, Future Internet, EAI Endorsed Transactions</li>
 <li><strong>Conferences:</strong> IEEE ICC 2018, 2022; IEEE VTC 2017, 2019, 2020; IEEE 5G World Forum 2020; UBICOMM 2020; NCC 2018&ndash;2020; IEEE ANTS 2014</li></ul>
 <h2>Industry, Standards and Policy</h2><hr><ul>
