@@ -88,7 +88,7 @@ img{max-width:100%}
 .mentee{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:4px;padding:.75em .9em;font-size:.82em;line-height:1.4}
 .m-name{font-weight:700;font-size:1.08em;margin-bottom:.35em}.m-name a{text-decoration:none}.m-name a:hover{text-decoration:underline}
 .m-row{display:flex;gap:.55em;margin-top:.25em;color:var(--muted)}.m-row:last-child{color:var(--text)}
-.m-lbl{flex:none;width:2.9em;font-size:.72em;text-transform:uppercase;letter-spacing:.05em;font-weight:700;padding-top:.2em;color:var(--muted)}.m-lbl.now{color:var(--accent)}
+.m-lbl{flex:none;width:3.9em;font-size:.72em;text-transform:uppercase;letter-spacing:.05em;font-weight:700;padding-top:.2em;color:var(--muted)}.m-lbl.now{color:var(--accent)}
 .m-src{font-size:.78em;color:var(--muted);font-style:italic;margin-left:.3em;white-space:nowrap}
 .m-note{font-size:.78em;color:var(--muted)}
 
