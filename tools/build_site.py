@@ -388,6 +388,11 @@ kb = '''<h2>Videos and Webinars</h2><hr><ul class="items">
 <li><strong><a href="https://celona.io/resources/industrial-ot-demo">Industrial OT Demo</a></strong> <i class="fas fa-video" aria-hidden="true"></i><br>Celona live demo, presented by Vanlin Sathya: real-time OT sensor monitoring and safety alerts over industrial private 5G<br><em>August 2026</em></li>
 <li><strong><a href="https://celona.io/resources/10-considerations-for-robust-private-5g-wireless-implementation-for-yard-management">10 Considerations for Robust Private 5G Wireless Implementation for Yard Management</a></strong> <i class="fas fa-video" aria-hidden="true"></i><br>Celona architect-led webinar on private 5G for yard operations: real-time tracking, security, worker communication and WMS/YMS/IoT integration<br><em>On demand</em></li>
 </ul>
+<h2>Blogs and Web Articles</h2><hr><ul class="items">
+<li><strong><a href="https://celona.io/resources/converged-wi-fi-7-and-private-5g-warehouse-design">Converged Wi-Fi 7 and Private 5G Warehouse Design</a></strong> <i class="fas fa-pen-nib" aria-hidden="true"></i><br>Celona blog, by Vanlin Sathya<br><em>December 2026</em></li>
+<li><strong><a href="https://web.archive.org/web/20260715131549/https://www.celona.io/5g-lan/the-seven-critical-considerations-for-private-5g-in-oil-and-gas">The Seven Critical Considerations for Private 5G in Oil and Gas</a></strong> <i class="fas fa-pen-nib" aria-hidden="true"></i><br>Celona blog, by Vanlin Sathya (archived copy)<br><em>February 2025</em></li>
+<li><strong><a href="https://web.archive.org/web/20260418134422/https://www.celona.io/refinery-tour">Refinery Tour</a></strong> <i class="fas fa-pen-nib" aria-hidden="true"></i><br>Celona web feature on private 5G in a refinery, contributor (archived copy)</li>
+</ul>
 <h2>Invited Talks, Panels and Demonstrations</h2><hr><ul>
 <li>Panel organizer and moderator, &ldquo;Private 5G Wireless for Enabling Industry 4.0/5.0&rdquo;, IEEE Future Networks World Forum, Bangalore, India, November 2025</li>
 <li>Live private 5G demonstrations, Honeywell User Group, San Antonio, Texas (June 2025) and the Netherlands (November 2025)</li>
