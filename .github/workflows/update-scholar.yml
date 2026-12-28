@@ -18,6 +18,8 @@ jobs:
           python-version: "3.12"
       - name: Fetch latest numbers
         run: python scripts/update_scholar.py
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
       - name: Commit if changed
         run: |
           if ! git diff --quiet -- assets/scholar.json; then

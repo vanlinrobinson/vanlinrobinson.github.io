@@ -4,8 +4,15 @@ Reads total citations, h-index, i10-index and the per-paper "Cited by"
 counts, and writes them to assets/scholar.json, which site.js loads on every
 page. Uses only the standard library. If Scholar blocks the request or the
 page cannot be parsed, the existing file is left untouched.
+
+Google Scholar refuses requests from GitHub's servers (HTTP 403), so when the
+environment variable SERPAPI_KEY is set (a free SerpApi key, stored as a
+repository secret), the numbers are read through SerpApi's Google Scholar
+Author API instead. Each run uses two of the free plan's 250 monthly searches.
 """
 import html
+import os
+import urllib.parse
 import json
 import re
 import sys
@@ -32,12 +39,38 @@ def fetch(cstart):
         return r.read().decode("utf-8", "replace")
 
 
-def main():
+def via_serpapi(api_key):
+    def get(start):
+        q = urllib.parse.urlencode({"engine": "google_scholar_author", "author_id": USER,
+                                    "hl": "en", "num": 100, "start": start, "api_key": api_key})
+        with urllib.request.urlopen(f"https://serpapi.com/search.json?{q}", timeout=60) as r:
+            return json.load(r)
+
+    data = get(0)
+    stats = {}
+    for row in data.get("cited_by", {}).get("table", []):
+        for name, val in row.items():
+            stats[name] = int(val.get("all", 0))
+    papers, start = {}, 0
+    while True:
+        arts = data.get("articles", [])
+        for a in arts:
+            n = (a.get("cited_by") or {}).get("value") or 0
+            if n:
+                k = key(a.get("title", ""))
+                papers[k] = max(int(n), papers.get(k, 0))
+        if len(arts) < 100:
+            break
+        start += 100
+        data = get(start)
+    return stats.get("citations"), stats.get("h_index"), stats.get("i10_index"), papers
+
+
+def via_scholar():
     first = fetch(0)
     stats = [s for s in re.findall(r'<td class="gsc_rsb_std">(\d+)</td>', first)]
     if len(stats) < 6:
-        print("Could not read the stats table (blocked or layout changed); keeping old data.")
-        return 0
+        return None, None, None, {}
     citations, h, i10 = int(stats[0]), int(stats[2]), int(stats[4])
 
     papers = {}
@@ -55,8 +88,21 @@ def main():
         cstart += 100
         time.sleep(5)
         page = fetch(cstart)
+    return citations, h, i10, papers
 
+
+def main():
+    api_key = os.environ.get("SERPAPI_KEY", "").strip()
+    citations, h, i10, papers = via_serpapi(api_key) if api_key else via_scholar()
+    if not citations or not papers:
+        print("Could not read the numbers (blocked or layout changed); keeping old data.")
+        return 0
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
+    if citations < old.get("citations", 0) * 0.8:
+        print(f"Got {citations} citations, far below {old['citations']}; looks wrong, keeping old data.")
+        return 0
+    if not h:
+        h, i10 = old.get("h"), old.get("i10")
     new = {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
            "citations": citations, "h": h, "i10": i10, "papers": papers}
     if {k: v for k, v in old.items() if k != "updated"} == {k: v for k, v in new.items() if k != "updated"}:
