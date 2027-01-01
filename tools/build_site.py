@@ -358,7 +358,7 @@ xb = '''<h2>Academic Qualifications</h2><hr><ul class="items">
 <li><strong>Project Officer, Computer Science and Engineering</strong><br>IIT Hyderabad, India<br><em>August 2016 &ndash; October 2016</em></li>
 </ul>
 <h2>Past and Current Research Collaborations</h2><hr>
-<p>University of Chicago, University of Washington, University of Utah, University of Notre Dame, North Carolina A&amp;T State University, Osaka University (Japan), Chongqing University (China), IIT Bhilai, NIT Warangal and NIST University (India).</p>
+<p>University of Chicago, University of Washington, University of Utah, University of Notre Dame, Johns Hopkins University, North Carolina A&amp;T State University, Osaka University (Japan), Chongqing University (China), IIT Bhilai, NIT Warangal and NIST University (India).</p>
 '''
 
 # ---------- AWARDS
